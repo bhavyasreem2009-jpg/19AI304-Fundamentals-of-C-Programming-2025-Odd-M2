@@ -56,7 +56,53 @@
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    float math, science, english, average;
+
+    printf("Enter marks in Math: ");
+    scanf("%f", &math);
+
+    printf("Enter marks in Science: ");
+    scanf("%f", &science);
+
+    printf("Enter marks in English: ");
+    scanf("%f", &english);
+
+    average = (math + science + english) / 3.0;
+
+    printf("Average Marks: %.2f\n", average);
+
+    if (average >= 90.0)
+    {
+        printf("Grade: A");
+    }
+    else
+    {
+        if (average >= 75.0)
+        {
+            printf("Grade: B");
+        }
+        else
+        {
+            if (average >= 50.0)
+            {
+                printf("Grade: C");
+            }
+            else
+            {
+                printf("Grade: F");
+            }
+        }
+    }
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/2140f61c-34cf-47cb-b469-b38b1eb44db7" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +134,22 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int i;
+
+    for(i = 1; i <= 10; i++)
+    {
+        printf("15 x %d = %d\n", i, 15 * i);
+    }
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/6bbfa9ae-3061-4154-91c9-bde505c978f5" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +192,41 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int n, i, flag = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    if(n <= 1)
+    {
+        flag = 1;
+    }
+    else
+    {
+        for(i = 2; i <= n / 2; i++)
+        {
+            if(n % i == 0)
+            {
+                flag = 1;
+                break;
+            }
+        }
+    }
+
+    if(flag == 0)
+        printf("%d is a Prime number", n);
+    else
+        printf("%d is Not a Prime number", n);
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/c021fc7d-6d42-4d09-9e2a-5e764d4f0ec7" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +274,35 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    for(i = 1; i <= 5; i++)
+    {
+        for(j = 1; j <= 5; j++)
+        {
+            if(i == 1)
+                printf("%d", j);
+            else if(i == 5)
+                printf("%d", 6 - j);
+            else if(j == 1)
+                printf("%d", i);
+            else if(j == 5)
+                printf("%d", 6 - i);
+            else
+                printf(" ");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (36)" src="https://github.com/user-attachments/assets/f0e69b54-e0e5-4040-a799-57139a64f984" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -187,23 +310,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
 # Ex.No:10
-  Generate the C code to display the pattern below.  
   
- 0
- 
- 7  0  7
- 
- 6  7  0  7  6
- 
- 5  6  7  0  7  6  5
- 
- 4  5  6  7  0  7  6  5  4
- 
- 3  4  5  6  7  0  7  6  5  4  3
- 
- 2  3  4  5  6  7  0  7  6  5  4  3  2
- 
- 1  2  3  4  5  6  7  0  7  6  5  4  3  2  1
 
 # Aim: 
   To formulate a C program to print a symmetric numeric pattern in which each row contains an increasing sequence of numbers from the row value up to 7, followed by 0 in the center, and then a decreasing sequence of numbers back to the row value.
@@ -232,6 +339,35 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+# program:
+#include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    for(i = 0; i <= 7; i++)
+    {
+        for(j = 7 - i; j <= 7; j++)
+        {
+            printf("%d ", j);
+        }
+
+        printf("0 ");
+
+        for(j = 7; j >= 7 - i; j--)
+        {
+            printf("%d ", j);
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
+# Output:
+<img width="1920" height="1080" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/400b87c3-f17e-4011-97e0-137fcd2c8413" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
